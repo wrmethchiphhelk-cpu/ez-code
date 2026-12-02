@@ -1,0 +1,27 @@
+{
+  "name": "botany-learning-mysql",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Botany learning site with a MySQL database",
+  "scripts": {
+    "build": "esbuild js/script.js --bundle --platform=browser --outfile=js/script.bundle.js",
+    "prestart": "npm run build",
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "overrides": {
+    "zod": "^4.6.7"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.9.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.14.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
